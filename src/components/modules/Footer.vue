@@ -24,6 +24,10 @@
       </div>
     </div>
     <span class="copy-right">Copyright 2020 无良的北极 Rights Reserved.</span>
+    <nav class="project-links">
+      <a href="https://www.linkai.work/days" target="_blank" rel="noopener">了解 My Days</a>
+      <a href="https://www.linkai.work/" target="_blank" rel="noopener">Link AI</a>
+    </nav>
     <van-overlay
       v-if="shouldShowHomeScreen"
       :show="showOverlay"
@@ -127,6 +131,17 @@ export default {
   font-size: 8px;
   text-align: center;
   color: gray;
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 4px 0;
+  font-size: 12px;
+}
+.project-links a {
+  text-decoration: underline;
 }
 .wrapper {
   display: flex;
